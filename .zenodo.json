@@ -1,0 +1,28 @@
+{
+  "title": "Virtual Chemistry Lab v2.0: Coupled 75/25 Cu-Graphene Composite, Shared EDTA Speciation & p53-Y220C SNAr Bioconjugation Suite",
+  "upload_type": "software",
+  "publication_date": "2026-12-30",
+  "creators": [
+    {
+      "name": "Caldwell, Dominique L.",
+      "affiliation": "Independent Researcher"
+    }
+  ],
+  "grants": [
+    {
+      "id": "10.13039/100000001::2207134"
+    }
+  ],
+  "description": "Self-contained v2.0 simulation, FastAPI router, React dashboard, and Unity shader visualization suite coupling hardened 75/25 Cu/Graphene thermal/percolation auditing, shared Bi3+/Cu2+/EDTA chelation speciation (log10 K_CuY = 18.80, log10 K_BiY = 27.80), and 12-warhead p53-Y220C Cys182 SNAr 2-sulfonylpyrimidine kinetics (2sp_01..2sp_12) with CSV/JSON batch export and CuGrapheneThermal.shader sync.",
+  "license": "mit",
+  "version": "2.0.0",
+  "keywords": [
+    "Virtual Chemistry Lab",
+    "p53-Y220C",
+    "SNAr Bioconjugation",
+    "2-Sulfonylpyrimidine",
+    "Cu-Graphene Composite",
+    "EDTA Speciation",
+    "Unity Shader"
+  ]
+}

@@ -1,0 +1,20 @@
+cff-version: 1.2.0
+message: "If you use Virtual Chemistry Lab v2.0 in your research, please cite it using these metadata."
+type: software
+title: "Virtual Chemistry Lab v2.0: Coupled 75/25 Cu-Graphene Composite, Shared EDTA Speciation & p53-Y220C SNAr Bioconjugation Suite"
+version: "2.0.0"
+date-released: "2026-12-30"
+authors:
+  - family-names: "Caldwell"
+    given-names: "Dominique L."
+    affiliation: "Independent Researcher"
+license: "MIT"
+keywords:
+  - "Virtual Chemistry Lab"
+  - "p53-Y220C"
+  - "SNAr Bioconjugation"
+  - "2-Sulfonylpyrimidine"
+  - "Cu-Graphene Composite"
+  - "EDTA Chelation Speciation"
+  - "FastAPI"
+  - "Unity Visualization"
